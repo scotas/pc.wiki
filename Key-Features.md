@@ -1,0 +1,2 @@
+Sends data to the Solr out-of-the-box installation via JSON over HTTP.
+￼Consumes data during query time with new SQL operators and functions. This connector does not require the Oracle internal JVM since it is developed completely on PL/SQL. It also works on Oracle 10g express, 10g standard and Enterprise Edition and any 11g installation.
