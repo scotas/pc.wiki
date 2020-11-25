@@ -6,4 +6,4 @@ Welcome to the Scotas Push wiki!
 
 [Install instructions for Oracle 18c XE](Installing-on-Oracle-18c-XE)
 
-Apache Solr tutorial in a relational way
+[Apache Solr tutorial in a relational way](Apache-Solr-tutorial-in-a-relational-way)
