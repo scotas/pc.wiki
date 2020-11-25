@@ -5,3 +5,5 @@ Welcome to the Scotas Push wiki!
 [Key Features](Scotas-Push-Connector--Key-Features)
 
 [Install instructions for Oracle 18c XE](Installing-on-Oracle-18c-XE)
+
+Apache Solr tutorial in a relational way
