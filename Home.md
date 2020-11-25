@@ -1,5 +1,5 @@
 Welcome to the Scotas Push wiki!
 
-[What is Scotas OLS](Scotas-OLS)
+[What is Scotas Push Connector](Scotas-Push-Connector)
 
 Install instructions
