@@ -7,6 +7,10 @@ Like Scotas Solr Push connector if you need Solr searching facilities but with e
 Scotas Solr Push Connector
 Solr Push Connector provides a near real-time free-text search solution which can be integrated really easy on any website or application. You can start with one machine and scale to hundreds. This is a two-way connector which integrates Oracle database with Solr/Lucene search engine.
 
+### The key features of Solr Push Connector are:
+- Sends data to the Solr out-of-the-box installation via JSON over HTTP.
+- Consumes data during query time with new SQL operators and functions. This connector does not require the Oracle internal JVM since it is developed completely on PL/SQL.
+
 ![Scotas Push Connector Diagram](https://www.scotas.com/images/grafico1.png)
 
 Read [Scotas Push Connector WhitePaper](http://www.scotas.com/download/scotas-pushconnector-wp.pdf)
