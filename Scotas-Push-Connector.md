@@ -9,4 +9,4 @@ Solr Push Connector provides a near real-time free-text search solution which ca
 
 ![Scotas Push Connector Diagram](https://www.scotas.com/images/grafico1.png)
 
-[Read Scotas Push Connector WhitePaper](http://www.scotas.com/download/scotas-pushconnector-wp.pdf)
+Read [Scotas Push Connector WhitePaper](http://www.scotas.com/download/scotas-pushconnector-wp.pdf)
