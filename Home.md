@@ -38,4 +38,5 @@ Notes:
 - [Push](https://github.com/scotas/pc): Solr Push connector (Scotas)
 - Context: Oracle® ConText product (from Oracle® Database 11g Release 2)
 - Solr: Apache Solr stand-alone
+
 [OLSPushConnector-UserGuide.pdf](https://github.com/user-attachments/files/32258661/OLSPushConnector-UserGuide.pdf)
